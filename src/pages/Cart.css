@@ -1,0 +1,172 @@
+
+.cart-page {
+  padding: 45px 7%;
+  min-height: 65vh;
+}
+
+.cart-page > h1 {
+  margin-bottom: 30px;
+  color: #24183d;
+}
+
+.cart-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 18px;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #eee;
+}
+
+.cart-item > img {
+  width: 85px;
+  height: 85px;
+  object-fit: contain;
+}
+
+.cart-item-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.cart-item-info h3 {
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.cart-item-info p {
+  color: #6c3ce9;
+  font-weight: bold;
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 12px;
+}
+
+.quantity-controls button {
+  width: 28px;
+  height: 28px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.cart-item-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 20px;
+}
+
+.remove-button {
+  background: none;
+  border: none;
+  color: #e53935;
+  cursor: pointer;
+}
+
+.cart-summary {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #eee;
+}
+
+.cart-summary h2 {
+  margin-bottom: 25px;
+}
+
+.summary-row,
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.summary-total {
+  font-size: 20px;
+  color: #6c3ce9;
+}
+
+.cart-note {
+  color: #777;
+  font-size: 12px;
+  margin: 15px 0;
+}
+
+.continue-link {
+  display: block;
+  text-align: center;
+  padding: 12px;
+  background: #6c3ce9;
+  color: white;
+  text-decoration: none;
+  border-radius: 7px;
+}
+
+.empty-cart {
+  text-align: center;
+  padding: 100px 20px;
+  min-height: 60vh;
+}
+
+.empty-icon {
+  font-size: 65px;
+  margin-bottom: 15px;
+}
+
+.empty-cart p {
+  color: #777;
+  margin: 12px 0 25px;
+}
+
+.continue-button {
+  display: inline-block;
+  background: #6c3ce9;
+  color: white;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+}
+
+@media (max-width: 750px) {
+  .cart-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-item {
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .cart-item > img {
+    width: 65px;
+    height: 65px;
+  }
+
+  .cart-item-info h3 {
+    font-size: 12px;
+  }
+
+  .cart-item-right strong {
+    font-size: 13px;
+  }
+}
